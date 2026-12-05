@@ -3,6 +3,7 @@
 #include "cell.h"
 #include "common.h"
 
+#include <cstdint>
 #include <functional>
 
 class Sheet : public SheetInterface {
