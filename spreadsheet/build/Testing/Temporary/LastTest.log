@@ -1,0 +1,37 @@
+Start testing: Dec 06 12:51 RTZ 2 (çèìà)
+----------------------------------------------------------
+1/1 Testing: spreadsheet_tests
+1/1 Test: spreadsheet_tests
+Command: "C:/Users/cptro/AppData/Local/Temp/opencode/cpp-spreadsheet/spreadsheet/build/spreadsheet.exe"
+Directory: C:/Users/cptro/AppData/Local/Temp/opencode/cpp-spreadsheet/spreadsheet/build
+"spreadsheet_tests" start time: Dec 06 12:51 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+TestPositionAndStringConversion OK
+TestPositionToStringInvalid OK
+TestStringToPositionInvalid OK
+TestEmpty OK
+TestInvalidPosition OK
+TestSetCellPlainText OK
+TestClearCell OK
+TestFormulaArithmetic OK
+TestFormulaReferences OK
+TestFormulaExpressionFormatting OK
+TestFormulaReferencedCells OK
+TestErrorValue OK
+TestErrorDiv0 OK
+TestEmptyCellTreatedAsZero OK
+TestFormulaInvalidPosition OK
+TestPrint OK
+TestCellReferences OK
+TestFormulaIncorrect OK
+TestCellCircularReferences OK
+<end of output>
+Test time =   0.32 sec
+----------------------------------------------------------
+Test Passed.
+"spreadsheet_tests" end time: Dec 06 12:51 RTZ 2 (çèìà)
+"spreadsheet_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 06 12:51 RTZ 2 (çèìà)

@@ -49,6 +49,11 @@ if(MSVC)
     target_compile_options(antlr4_static PRIVATE /W0)
 endif()
 
+include(CTest)
+if(BUILD_TESTING)
+    add_test(NAME spreadsheet_tests COMMAND spreadsheet)
+endif()
+
 install(
     TARGETS spreadsheet
     DESTINATION bin

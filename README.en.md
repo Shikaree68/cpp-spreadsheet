@@ -55,8 +55,14 @@ googletest is incompatible with CMake 4.
 ./build/spreadsheet
 ```
 
-The executable currently runs the core test suite. The `Sheet`, `Cell` and
-`ParseFormula` APIs can also be used as a library — see
+The executable currently runs the core test suite; the same suite is registered
+with CTest:
+
+```bash
+ctest --test-dir build --output-on-failure
+```
+
+The `Sheet`, `Cell` and `ParseFormula` APIs can also be used as a library — see
 [`spreadsheet/sheet.h`](spreadsheet/sheet.h) and
 [`spreadsheet/formula.h`](spreadsheet/formula.h).
 

@@ -55,9 +55,15 @@ googletest несовместим с CMake 4.
 ./build/spreadsheet
 ```
 
-Сейчас исполняемый файл прогоняет набор тестов ядра. Сами классы `Sheet`,
-`Cell` и `ParseFormula` можно использовать как библиотеку — см.
-[`spreadsheet/sheet.h`](spreadsheet/sheet.h) и
+Сейчас исполняемый файл прогоняет набор тестов ядра; тот же набор зарегистрирован
+в CTest:
+
+```bash
+ctest --test-dir build --output-on-failure
+```
+
+Сами классы `Sheet`, `Cell` и `ParseFormula` можно использовать как библиотеку —
+см. [`spreadsheet/sheet.h`](spreadsheet/sheet.h) и
 [`spreadsheet/formula.h`](spreadsheet/formula.h).
 
 ## Структура
